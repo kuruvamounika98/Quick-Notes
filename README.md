@@ -6,7 +6,7 @@ Quick Notes is a simple web application that allows users to write and save note
 
 
 
-!\[Screenshot](screenshot.png)
+!\[Screenshot](Screenshot.png)
 
 
 
